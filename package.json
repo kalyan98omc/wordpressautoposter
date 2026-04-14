@@ -1,0 +1,17 @@
+{
+  "name": "kalyan-publisher",
+  "version": "1.0.0",
+  "description": "Dr. Kalyan Auto Content Publisher",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^2.7.0",
+    "multer": "^1.4.5-lts.1",
+    "xlsx": "^0.18.5",
+    "node-cron": "^3.0.3"
+  }
+}
